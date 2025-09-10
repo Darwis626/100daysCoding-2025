@@ -1,6 +1,6 @@
 public class Main {
     public static void main ( String [] args){
-        system.out.println ("Darwis");
+        System.out.println ("Darwis");
         // ini untuk komentar //
         
         
